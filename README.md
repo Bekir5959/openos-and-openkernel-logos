@@ -5,6 +5,8 @@ kernel.
 
 ![The OpenOS logo, the OpenKernel logo, the two wordmarks and the three lockups](docs/overview.png)
 
+What the logos mean: [`MEANING.md`](MEANING.md).
+
 - **Copyright:** © 2026 Bekir (https://github.com/Bekir5959).
 - **Licence:** every file in this repository, except `LICENSE` (the text of
   the licence itself), is licensed under the Creative Commons
