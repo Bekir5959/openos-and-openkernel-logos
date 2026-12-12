@@ -3,6 +3,8 @@
 The official logos of OpenOS, the operating system, and OpenKernel, its
 kernel.
 
+![The OpenOS logo, the OpenKernel logo, the two wordmarks and the three lockups](docs/overview.png)
+
 - **Copyright:** © 2026 Bekir (https://github.com/Bekir5959).
 - **Licence:** every file in this repository, except `LICENSE` (the text of
   the licence itself), is licensed under the Creative Commons
@@ -28,6 +30,7 @@ kernel.
 | `logos/openkernel/openkernel-wordmark.svg` | The name "ʘpenKernel". |
 | `logos/openkernel/openkernel-lockup.svg` | Logo and name together. |
 | `logos/openkernel/openkernel-favicon.svg` | OpenKernel logo for browser tabs. |
+| `docs/overview.png` | All the logos on one sheet, as shown above. |
 | `web/` | Website icons for OpenOS: `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-512-maskable.png`, `site.webmanifest` and `head-snippet.html`, the lines to paste into a page's `<head>`. |
 
 Files without a suffix are drawn in ink for light backgrounds. Files ending
